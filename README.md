@@ -1,5 +1,5 @@
-This is a Backend Project for Url Shortner.
-the stack used :
+This is a Backend Project "Url Shortner".
+The Tech stack used :
 Frontend:
 
 - EJS (Embedded JavaScript Templates) – for rendering dynamic HTML pages (home.ejs, login.ejs, signup.ejs)
